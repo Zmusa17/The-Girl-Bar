@@ -1,0 +1,8 @@
+{
+  "name": "Girl bar",
+  "description": "Women-only beauty salon and bridal artistry studio in Gulberg III, Lahore offering signature makeup, hair styling, skincare, and curated bridal packages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
